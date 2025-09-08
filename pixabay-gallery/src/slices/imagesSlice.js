@@ -1,3 +1,29 @@
+/**
+ * Images Slice
+ * 
+ * This file defines the Redux slice for managing image data fetched from the API.
+ * It includes asynchronous actions for fetching images and reducers for handling
+ * category, pagination, and sorting.
+ * 
+ * State Structure:
+ * - data: Array of images.
+ * - category: Selected image category.
+ * - page: Current page number.
+ * - total: Total number of images.
+ * - perPage: Images per page.
+ * - loading: Loading state for async requests.
+ * - error: Error message if request fails.
+ * - sort: Sorting parameter.
+ * 
+ * Async Thunks:
+ * - fetchImages: Fetches images from the backend API with filters and pagination.
+ * 
+ * Reducers:
+ * - setCategory: Sets the current category and resets page.
+ * - nextPage: Advances to the next page.
+ * - prevPage: Goes back to the previous page.
+ * - setSort: Sets the sorting parameter and resets page.
+ */
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import axios from 'axios';
 

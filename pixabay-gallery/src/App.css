@@ -47,13 +47,11 @@
   box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
   border: 2px solid #4CAF50;      
 }
-/* General layout */
 .app-container {
   text-align: center;
   font-family: Arial, sans-serif;
 }
 
-/* Navigation buttons */
 .nav-buttons {
   display: flex;
   justify-content: space-between;
@@ -151,6 +149,7 @@
 .modal-content {
   width: 350px;
   max-width: 90%;
+  height: 800px;
   margin: auto;
   padding: 30px;
   text-align: center;
@@ -204,6 +203,7 @@
 .modal-image {
   width: 100%;
   height: auto;
+  height: 350px;
   border-radius: 12px;
   margin-bottom: 15px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);

@@ -1,3 +1,15 @@
+/**
+ * @file pixabayService.js
+ * @description Utility for interacting with the Pixabay API.
+ *              Provides a function to fetch images by category, page, and sort order.
+ * 
+ * @function fetchImagesFromPixabay
+ * @param {string} category - The category of images to fetch (default: "nature").
+ * @param {number} page - The page number for pagination (default: 1).
+ * @param {string} sort - Sort order, either "id" or "date" (default: "id").
+ * @returns {Promise<Object>} Object containing total hits, page, perPage, and images array.
+ * @throws {Error} If the request to Pixabay fails.
+ */
 const axios = require("axios");
 
 const PIXABAY_API_KEY = process.env.PIXABAY_API_KEY;
