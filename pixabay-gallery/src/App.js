@@ -1,3 +1,23 @@
+/**
+ * Main Application Component
+ * 
+ * This component renders the image gallery, navigation, sorting, and modals.
+ * It connects to the Redux store to fetch and display images from the backend API.
+ * 
+ * Features:
+ * - Fetches images by category, page, and sort order.
+ * - Allows navigation between pages.
+ * - Enables category selection via modal.
+ * - Supports sorting by ID or date.
+ * - Displays image details in a modal.
+ * 
+ * State:
+ * - selectedImage: The image selected for details modal.
+ * - isCategoryModalOpen: Controls category selection modal visibility.
+ * 
+ * Redux State:
+ * - data, category, page, loading, error, total, perPage, sort (from images slice)
+ */
 import React, { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import './App.css';

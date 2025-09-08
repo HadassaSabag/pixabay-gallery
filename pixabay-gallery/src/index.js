@@ -1,3 +1,16 @@
+/**
+ * Application Entry Point
+ * 
+ * This file initializes and renders the React application.
+ * It wraps the App component with Redux Provider to enable global state management.
+ * 
+ * Main Components:
+ * - App: The root component of the application.
+ * - Provider: Supplies the Redux store to the app.
+ * 
+ * Additional:
+ * - reportWebVitals: Used for measuring app performance.
+ */
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
@@ -14,5 +27,6 @@ root.render(
    </Provider>
   </React.StrictMode>
 );
+// Measure performance 
 reportWebVitals();
 
